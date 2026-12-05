@@ -1,0 +1,24 @@
+{
+  "name": "termgl",
+  "version": "0.1.0",
+  "description": "A lightweight terminal graphics engine for Node.js",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": "./src/index.js",
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/basic.js"
+  },
+  "keywords": [
+    "terminal",
+    "graphics",
+    "rendering",
+    "ascii",
+    "game-engine"
+  ],
+  "author": "Huseyn Gaflanov",
+  "license": "MIT"
+}
